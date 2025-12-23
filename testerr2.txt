@@ -1,0 +1,21 @@
+PROGRAMME _yo_uss  
+
+VAR{
+    INTEGER moon, ines;
+	FLOAT mira, yous;
+	INTEGER klaus [100];
+	CONST ronen = 10;
+    CONST melaaay = 5;
+}
+
+BEGIN
+ /*ici c la partie code*/
+ 
+  
+  IF ( (ronen + youss) && (melaaay + moon)){
+       yous = ronen + melaaay ;
+  } ELSE {ronen = yous;}
+  
+	WRITELN('hello',yous,'yes');
+	
+END.

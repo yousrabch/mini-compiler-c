@@ -1,0 +1,54 @@
+PROGRAMME acad 
+VAR{
+// commentaire
+INTEGER L, N_1, m, n,i,j, Nombre, y ;
+FLOAT Mi, nil, hi, Ti, Si, result;
+CONST Idf_1 = 32 ;
+CONST val = (-9),mal = 3, cal = 10 ;
+INTEGER x[10] ;
+FLOAT Tab3[8] ;
+// commentaire
+}
+BEGIN
+/* commentaire */
+
+
+
+//y = 3;
+//i = y + L;  
+//result = m  + (n * 2) + 1;
+
+x[8] = hi;
+ nil = hi ;
+
+ i = 2;
+ 
+ 
+ 
+ 
+ IF(( (hi > L) && ( (N_1 < L) || (N_1 < L) ) ) ){  Mi=L+2.6; }
+   ELSE {
+              IF(((i > hi) && (hi > L))){
+       i=3;
+ }
+   }
+   
+   WHILE ( i < n) { 
+      i=i+2;
+	WRITELN('Entrez un nombre :'); 
+	READLN(Nombre);
+	WRITELN('Le nombre est :', Nombre ,'. ' );
+	
+	 WHILE ( Mi < n) { 
+      i= i+2 / L * 4 ;}
+
+	FOR (mal : 0: 2 :n) {
+	i=i+2;
+	FOR (i : 3: 1 :n) {
+	hi=i+4;
+	} 
+	} 
+
+}
+ 
+END.
